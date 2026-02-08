@@ -1,0 +1,3710 @@
+entities:
+  com.meta.models.Scene:
+    - components:
+        com.meta.components.Name:
+          {}
+        com.meta.components.Scene:
+          nodes:
+            - ref:Sketchfab_model
+      tag: Scene
+  com.meta.models.SceneNode:
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door.Shape_cage_metal.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Door.Shape_cage_metal.001_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door.Shape_cage_metal.001_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_4.Shape_cage_metal.010_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Door_dup_4.Shape_cage_metal.010_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_4.Shape_cage_metal.010_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_2.Shape_lock_metal.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Door_dup_2.Shape_lock_metal.001_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_2.Shape_lock_metal.001_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_5.Shape_lock_metal.004_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Door_dup_5.Shape_lock_metal.004_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_5.Shape_lock_metal.004_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Door.Shape_metal_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Door.Shape_metal_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Door.Shape_metal_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Door.Shape_wooden_door_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Door.Shape_wooden_door_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Door.Shape_wooden_door_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_6.Shape_lock_metal.005_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Door_dup_6.Shape_lock_metal.005_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_6.Shape_lock_metal.005_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_6.Shape_cage_metal.016_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Door_dup_6.Shape_cage_metal.016_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_6.Shape_cage_metal.016_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_3.Shape_lock_metal.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Door_dup_3.Shape_lock_metal.002_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_3.Shape_lock_metal.002_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_3.Shape_cage_metal.007_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Door_dup_3.Shape_cage_metal.007_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_3.Shape_cage_metal.007_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage.Shape_chain_metal_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage.Shape_chain_metal_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage.Shape_chain_metal_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top.Shape_chain_metal.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Top.Shape_chain_metal.001_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top.Shape_chain_metal.001_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top.Shape_cage_metal.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Top.Shape_cage_metal.002_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top.Shape_cage_metal.002_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_2.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_2.Shape_lock_metal.001_01
+            - ref:Fantasy Prison Cage Door_dup_2.Shape_cage_metal.004_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_2.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_2.Shape_cage_metal.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage_dup_2.Shape_cage_metal.003_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_2.Shape_cage_metal.003_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_4.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_4.Shape_lock_metal.003_0
+            - ref:Fantasy Prison Cage Door_dup_4.Shape_cage_metal.010_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_4.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_4.Shape_chain_metal.006_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage_dup_4.Shape_chain_metal.006_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_4.Shape_chain_metal.006_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_4.Shape_cage_metal.011_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Top_dup_4.Shape_cage_metal.011_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_4.Shape_cage_metal.011_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_5.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_5.Shape_lock_metal.004_01
+            - ref:Fantasy Prison Cage Door_dup_5.Shape_cage_metal.013_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_5.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_5.Shape_cage_metal.012_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage_dup_5.Shape_cage_metal.012_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_5.Shape_cage_metal.012_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_5.Shape_chain_metal.008_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage_dup_5.Shape_chain_metal.008_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_5.Shape_chain_metal.008_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_5.Shape_chain_metal.009_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Top_dup_5.Shape_chain_metal.009_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_5.Shape_chain_metal.009_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Ceiling.Shape_bars_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Ceiling.Shape_bars_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Ceiling.Shape_bars_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Ceiling.Shape_ceiling_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Ceiling.Shape_ceiling_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Ceiling.Shape_ceiling_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall3.Shape_metal.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall3.Shape_metal.002_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall3.Shape_metal.002_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall3.Shape_Woodbeams.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall3.Shape_Woodbeams.002_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall3.Shape_Woodbeams.002_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall3.Shape_wall.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall3.Shape_wall.002_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall3.Shape_wall.002_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall1.Shape_beam_metal_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall1.Shape_beam_metal_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall1.Shape_beam_metal_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall1.Shape_Woodbeams_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall1.Shape_Woodbeams_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall1.Shape_Woodbeams_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall1.Shape_wall_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall1.Shape_wall_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall1.Shape_wall_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall1.Shape_stonearch_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall1.Shape_stonearch_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall1.Shape_stonearch_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall2.Shape_metal.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall2.Shape_metal.001_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall2.Shape_metal.001_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall2.Shape_Woodbeams.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall2.Shape_Woodbeams.001_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall2.Shape_Woodbeams.001_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall4.Shape_stoneblocks.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall4.Shape_stoneblocks.002_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall4.Shape_stoneblocks.002_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall4.Shape_metal.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall4.Shape_metal.003_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall4.Shape_metal.003_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall4.Shape_Woodbeams.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall4.Shape_Woodbeams.003_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall4.Shape_Woodbeams.003_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_6.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_6.Shape_lock_metal.005_01
+            - ref:Fantasy Prison Cage Door_dup_6.Shape_cage_metal.016_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_6.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_6.Shape_cage_metal.015_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage_dup_6.Shape_cage_metal.015_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_6.Shape_cage_metal.015_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_6.Shape_chain_metal.010_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage_dup_6.Shape_chain_metal.010_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_6.Shape_chain_metal.010_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_7.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_7.Shape_lock_metal.006_01
+            - ref:Fantasy Prison Cage Door_dup_7.Shape_cage_metal.019_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_7.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_7.Shape_chain_metal.013_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Top_dup_7.Shape_chain_metal.013_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_7.Shape_chain_metal.013_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_7.Shape_cage_metal.020_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Top_dup_7.Shape_cage_metal.020_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_7.Shape_cage_metal.020_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_3.Shape_cage_metal.006_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage_dup_3.Shape_cage_metal.006_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_3.Shape_cage_metal.006_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_3.Shape_chain_metal.005_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Top_dup_3.Shape_chain_metal.005_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_3.Shape_chain_metal.005_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage.Shape_cage_metal_0
+            - ref:Fantasy Prison Cage.Shape_chain_metal_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Lights3.Shape_light_metal.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Lights3.Shape_light_metal.002_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Lights3.Shape_light_metal.002_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Lights3.Shape_light.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Lights3.Shape_light.002_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Lights3.Shape_light.002_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_2.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage_dup_2.Shape_cage_metal.003_01
+            - ref:Fantasy Prison Cage_dup_2.Shape_chain_metal.002_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_2.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_2.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Top_dup_2.Shape_chain_metal.003_01
+            - ref:Fantasy Prison Cage Top_dup_2.Shape_cage_metal.005_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_2.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_4
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_4.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_4
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_4.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage_dup_4.Shape_cage_metal.009_01
+            - ref:Fantasy Prison Cage_dup_4.Shape_chain_metal.006_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_4.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_4.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Top_dup_4.Shape_chain_metal.007_01
+            - ref:Fantasy Prison Cage Top_dup_4.Shape_cage_metal.011_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_4.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Ceiling.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Ceiling.Shape_bars_01
+            - ref:Fantasy Prison Ceiling.Shape_stone_ceiling_0
+            - ref:Fantasy Prison Ceiling.Shape_ceiling_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Ceiling.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Floor.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Floor.Shape_floor_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Floor.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall3.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Wall3.Shape_beam_metal.002_01
+            - ref:Fantasy Prison Wall3.Shape_metal.002_01
+            - ref:Fantasy Prison Wall3.Shape_stoneblocks.001_01
+            - ref:Fantasy Prison Wall3.Shape_Woodbeams.002_01
+            - ref:Fantasy Prison Wall3.Shape_wall.002_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall3.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Door
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Door.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Door
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall4.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Wall4.Shape_beam_metal.003_0
+            - ref:Fantasy Prison Wall4.Shape_stoneblocks.002_01
+            - ref:Fantasy Prison Wall4.Shape_metal.003_01
+            - ref:Fantasy Prison Wall4.Shape_wall.003_01
+            - ref:Fantasy Prison Wall4.Shape_Woodbeams.003_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall4.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_7
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_7.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_7
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_7.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Top_dup_7.Shape_chain_metal.013_01
+            - ref:Fantasy Prison Cage Top_dup_7.Shape_cage_metal.020_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_7.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Lights1.Shape_light_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Lights1.Shape_light_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Lights1.Shape_light_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Lights2.Shape_light_metal.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Lights2.Shape_light_metal.001_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Lights2.Shape_light_metal.001_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Lights2.Shape_light.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Lights2.Shape_light.001_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Lights2.Shape_light.001_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_7.Shape_chain_metal.012_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage_dup_7.Shape_chain_metal.012_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_7.Shape_chain_metal.012_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_3
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_3.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_3
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_3.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage_dup_3.Shape_cage_metal.006_01
+            - ref:Fantasy Prison Cage_dup_3.Shape_chain_metal.004_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_3.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_3.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Top_dup_3.Shape_chain_metal.005_01
+            - ref:Fantasy Prison Cage Top_dup_3.Shape_cage_metal.008_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_3.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_4.Shape_cage_metal.009_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage_dup_4.Shape_cage_metal.009_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_4.Shape_cage_metal.009_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Lights4.Shape_light_metal.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Lights4.Shape_light_metal.003_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Lights4.Shape_light_metal.003_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door
+            - ref:Fantasy Prison Cage.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Top.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_6.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Top_dup_6.Shape_chain_metal.011_01
+            - ref:Fantasy Prison Cage Top_dup_6.Shape_cage_metal.017_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_6.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Lights3.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Lights3.Shape_light_metal.002_01
+            - ref:Fantasy Prison Lights3.Shape_light.002_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Lights3.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_2
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_2
+            - ref:Fantasy Prison Cage_dup_2.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_2
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_4
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_4
+            - ref:Fantasy Prison Cage_dup_4.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_4
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_5
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_5
+            - ref:Fantasy Prison Cage_dup_5.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_5
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall2
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Wall2.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall2
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall2.Shape_stoneblocks_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall2.Shape_stoneblocks_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall2.Shape_stoneblocks_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_6
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_6
+            - ref:Fantasy Prison Cage_dup_6.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_6
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_6
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Top_dup_6.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_6
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_7
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Top_dup_7.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_7
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Lights2.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Lights2.Shape_light_metal.001_01
+            - ref:Fantasy Prison Lights2.Shape_light.001_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Lights2.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage 2.001
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage_dup_2
+            - ref:Fantasy Prison Cage Top_dup_2
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage 2.001
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage 2.003
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage_dup_4
+            - ref:Fantasy Prison Cage Top_dup_4
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage 2.003
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Ceiling
+            - ref:Fantasy Prison Floor
+            - ref:Fantasy Prison Wall1
+            - ref:Fantasy Prison Wall2
+            - ref:Fantasy Prison Wall3
+            - ref:Fantasy Prison Wall4
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage 2.005
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage_dup_6
+            - ref:Fantasy Prison Cage Top_dup_6
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage 2.005
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Lights2
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Lights2.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Lights2
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Lights1.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Lights1.Shape_light_metal_01
+            - ref:Fantasy Prison Lights1.Shape_light_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Lights1.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_2.Shape_chain_metal.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Top_dup_2.Shape_chain_metal.003_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_2.Shape_chain_metal.003_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_2
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Top_dup_2.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_2
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_3
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_3
+            - ref:Fantasy Prison Cage_dup_3.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_3
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall3.Shape_beam_metal.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall3.Shape_beam_metal.002_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall3.Shape_beam_metal.002_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Top.Shape_chain_metal.001_01
+            - ref:Fantasy Prison Cage Top.Shape_cage_metal.002_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_5.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Top_dup_5.Shape_chain_metal.009_01
+            - ref:Fantasy Prison Cage Top_dup_5.Shape_cage_metal.014_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_5.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall2.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Wall2.Shape_stoneblocks_01
+            - ref:Fantasy Prison Wall2.Shape_metal.001_01
+            - ref:Fantasy Prison Wall2.Shape_Woodbeams.001_01
+            - ref:Fantasy Prison Wall2.Shape_wall.001_01
+            - ref:Fantasy Prison Wall2.Shape_beam_metal.001_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall2.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_6.Shape_chain_metal.011_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Top_dup_6.Shape_chain_metal.011_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_6.Shape_chain_metal.011_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_6.Shape_cage_metal.017_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Top_dup_6.Shape_cage_metal.017_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_6.Shape_cage_metal.017_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Lights1
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Lights1.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Lights1
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_4.Shape_chain_metal.007_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Top_dup_4.Shape_chain_metal.007_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_4.Shape_chain_metal.007_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall2.Shape_wall.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall2.Shape_wall.001_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall2.Shape_wall.001_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_2.Shape_chain_metal.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage_dup_2.Shape_chain_metal.002_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_2.Shape_chain_metal.002_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_6.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage_dup_6.Shape_cage_metal.015_01
+            - ref:Fantasy Prison Cage_dup_6.Shape_chain_metal.010_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_6.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cages
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - -0.707106709
+            - 0.707106829
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 100
+            - 100
+            - 100
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison
+            - ref:Fantasy Prison Cage 2
+            - ref:Fantasy Prison Cage 2.001
+            - ref:Fantasy Prison Cage 2.002
+            - ref:Fantasy Prison Cage 2.003
+            - ref:Fantasy Prison Cage 2.004
+            - ref:Fantasy Prison Cage 2.005
+            - ref:Fantasy Prison Cage 2.006
+            - ref:Fantasy Prison Lights1
+            - ref:Fantasy Prison Lights2
+            - ref:Fantasy Prison Lights3
+            - ref:Fantasy Prison Lights4
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cages
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_2.Shape_cage_metal.004_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Door_dup_2.Shape_cage_metal.004_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_2.Shape_cage_metal.004_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_7.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage_dup_7.Shape_cage_metal.018_01
+            - ref:Fantasy Prison Cage_dup_7.Shape_chain_metal.012_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_7.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Lights4
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Lights4.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Lights4
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall1.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Wall1.Shape_beam_metal_01
+            - ref:Fantasy Prison Wall1.Shape_Woodbeams_01
+            - ref:Fantasy Prison Wall1.Shape_wall_01
+            - ref:Fantasy Prison Wall1.Shape_stonearch_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall1.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_7
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_7
+            - ref:Fantasy Prison Cage_dup_7.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_7
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage 2.004
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage_dup_5
+            - ref:Fantasy Prison Cage Top_dup_5
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage 2.004
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_4
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Top_dup_4.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_4
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Door.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Door.Shape_metal_01
+            - ref:Fantasy Prison Door.Shape_wooden_door_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Door.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage.Shape_cage_metal_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage.Shape_cage_metal_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage.Shape_cage_metal_0
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage 2
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage
+            - ref:Fantasy Prison Cage Top
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage 2
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Ceiling
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Ceiling.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Ceiling
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_5
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Top_dup_5.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_5
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_3.Shape_chain_metal.004_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage_dup_3.Shape_chain_metal.004_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_3.Shape_chain_metal.004_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Sketchfab_model
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.707106769
+            - -0.707106769
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 2
+            - 2
+            - 2
+          componentVersion: 1
+          children:
+            - ref:Prison Cages.fbx
+        com.meta.components.Visibility:
+          visible: true
+      tag: Sketchfab_model
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall4.Shape_beam_metal.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall4.Shape_beam_metal.003_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall4.Shape_beam_metal.003_0
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage 2.006
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage_dup_7
+            - ref:Fantasy Prison Cage Top_dup_7
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage 2.006
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_2.Shape_cage_metal.005_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Top_dup_2.Shape_cage_metal.005_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_2.Shape_cage_metal.005_0
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_7.Shape_cage_metal.018_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage_dup_7.Shape_cage_metal.018_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_7.Shape_cage_metal.018_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door.Shape_lock_metal_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Door.Shape_lock_metal_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door.Shape_lock_metal_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door.Shape_lock_metal_01
+            - ref:Fantasy Prison Cage Door.Shape_cage_metal.001_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_7.Shape_cage_metal.019_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Door_dup_7.Shape_cage_metal.019_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_7.Shape_cage_metal.019_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Floor.Shape_floor_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Floor.Shape_floor_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Floor.Shape_floor_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall4
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Wall4.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall4
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Ceiling.Shape_stone_ceiling_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Ceiling.Shape_stone_ceiling_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Ceiling.Shape_stone_ceiling_0
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Lights4.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Lights4.Shape_light_metal.003_01
+            - ref:Fantasy Prison Lights4.Shape_light.003_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Lights4.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_7.Shape_lock_metal.006_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Door_dup_7.Shape_lock_metal.006_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_7.Shape_lock_metal.006_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Lights1.Shape_light_metal_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Lights1.Shape_light_metal_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Lights1.Shape_light_metal_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_3.Shape_cage_metal.008_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Top_dup_3.Shape_cage_metal.008_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_3.Shape_cage_metal.008_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Lights3
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Lights3.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Lights3
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_5.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage_dup_5.Shape_cage_metal.012_01
+            - ref:Fantasy Prison Cage_dup_5.Shape_chain_metal.008_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage_dup_5.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: RootNode
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cages
+        com.meta.components.Visibility:
+          visible: true
+      tag: RootNode
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_6
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_6.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_6
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Floor
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Floor.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Floor
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Prison Cages.fbx
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.707106769
+            - 0.707106769
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 0.00999999978
+            - 0.00999999978
+            - 0.00999999978
+          componentVersion: 1
+          children:
+            - ref:RootNode
+        com.meta.components.Visibility:
+          visible: true
+      tag: Prison Cages.fbx
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_4.Shape_lock_metal.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Door_dup_4.Shape_lock_metal.003_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_4.Shape_lock_metal.003_0
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall3.Shape_stoneblocks.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall3.Shape_stoneblocks.001_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall3.Shape_stoneblocks.001_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall1
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Door
+            - ref:Fantasy Prison Wall1.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall1
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_3.Shape
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_3.Shape_lock_metal.002_01
+            - ref:Fantasy Prison Cage Door_dup_3.Shape_cage_metal.007_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_3.Shape
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_3
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Top_dup_3.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_3
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Lights4.Shape_light.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Lights4.Shape_light.003_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Lights4.Shape_light.003_0
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_5.Shape_cage_metal.014_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Top_dup_5.Shape_cage_metal.014_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Top_dup_5.Shape_cage_metal.014_0
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage 2.002
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage_dup_3
+            - ref:Fantasy Prison Cage Top_dup_3
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage 2.002
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_2
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_2.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_2
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall4.Shape_wall.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall4.Shape_wall.003_0
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall4.Shape_wall.003_01
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_5
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Cage Door_dup_5.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_5
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_5.Shape_cage_metal.013_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Cage Door_dup_5.Shape_cage_metal.013_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Cage Door_dup_5.Shape_cage_metal.013_0
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall2.Shape_beam_metal.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:Fantasy Prison Wall2.Shape_beam_metal.001_01
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall2.Shape_beam_metal.001_0
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Fantasy Prison Wall3
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - -1.32348898e-23
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+          children:
+            - ref:Fantasy Prison Wall3.Shape
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fantasy Prison Wall3
+metadata:
+  version: 1.35

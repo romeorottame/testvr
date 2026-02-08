@@ -1,0 +1,2436 @@
+scene: docref:Main.scene
+entities:
+  com.meta.models.AssetFolder:
+    - components:
+        com.meta.components.AssetFolder:
+          assets:
+            - ref:image0
+            - ref:image1
+            - ref:image10
+            - ref:image11
+            - ref:image12
+            - ref:image13
+            - ref:image14
+            - ref:image15
+            - ref:image16
+            - ref:image17
+            - ref:image18
+            - ref:image19
+            - ref:image2
+            - ref:image20
+            - ref:image21
+            - ref:image22
+            - ref:image23
+            - ref:image24
+            - ref:image25
+            - ref:image26
+            - ref:image27
+            - ref:image28
+            - ref:image3
+            - ref:image4
+            - ref:image5
+            - ref:image6
+            - ref:image7
+            - ref:image8
+            - ref:image9
+            - ref:Woodbeams
+            - ref:Woodbeams.001
+            - ref:Woodbeams.002
+            - ref:Woodbeams.003
+            - ref:bars
+            - ref:beam_metal
+            - ref:beam_metal.001
+            - ref:beam_metal.002
+            - ref:beam_metal.003
+            - ref:cage_metal
+            - ref:cage_metal.001
+            - ref:cage_metal.002
+            - ref:cage_metal.003
+            - ref:cage_metal.004
+            - ref:cage_metal.005
+            - ref:cage_metal.006
+            - ref:cage_metal.007
+            - ref:cage_metal.008
+            - ref:cage_metal.009
+            - ref:cage_metal.010
+            - ref:cage_metal.011
+            - ref:cage_metal.012
+            - ref:cage_metal.013
+            - ref:cage_metal.014
+            - ref:cage_metal.015
+            - ref:cage_metal.016
+            - ref:cage_metal.017
+            - ref:cage_metal.018
+            - ref:cage_metal.019
+            - ref:cage_metal.020
+            - ref:ceiling
+            - ref:chain_metal
+            - ref:chain_metal.001
+            - ref:chain_metal.002
+            - ref:chain_metal.003
+            - ref:chain_metal.004
+            - ref:chain_metal.005
+            - ref:chain_metal.006
+            - ref:chain_metal.007
+            - ref:chain_metal.008
+            - ref:chain_metal.009
+            - ref:chain_metal.010
+            - ref:chain_metal.011
+            - ref:chain_metal.012
+            - ref:chain_metal.013
+            - ref:floor
+            - ref:light
+            - ref:light.001
+            - ref:light.002
+            - ref:light.003
+            - ref:light_metal
+            - ref:light_metal.001
+            - ref:light_metal.002
+            - ref:light_metal.003
+            - ref:lock_metal
+            - ref:lock_metal.001
+            - ref:lock_metal.002
+            - ref:lock_metal.003
+            - ref:lock_metal.004
+            - ref:lock_metal.005
+            - ref:lock_metal.006
+            - ref:metal
+            - ref:metal.001
+            - ref:metal.002
+            - ref:metal.003
+            - ref:stone_ceiling
+            - ref:stonearch
+            - ref:stoneblocks
+            - ref:stoneblocks.001
+            - ref:stoneblocks.002
+            - ref:wall
+            - ref:wall.001
+            - ref:wall.002
+            - ref:wall.003
+            - ref:wooden_door
+            - ref:Fantasy Prison Cage Door.Shape_cage_metal.001_0
+            - ref:Fantasy Prison Cage Door.Shape_lock_metal_0
+            - ref:Fantasy Prison Cage Door_dup_2.Shape_cage_metal.004_0
+            - ref:Fantasy Prison Cage Door_dup_2.Shape_lock_metal.001_0
+            - ref:Fantasy Prison Cage Door_dup_3.Shape_cage_metal.007_0
+            - ref:Fantasy Prison Cage Door_dup_3.Shape_lock_metal.002_0
+            - ref:Fantasy Prison Cage Door_dup_4.Shape_cage_metal.010_0
+            - ref:Fantasy Prison Cage Door_dup_4.Shape_lock_metal.003_01
+            - ref:Fantasy Prison Cage Door_dup_5.Shape_cage_metal.013_01
+            - ref:Fantasy Prison Cage Door_dup_5.Shape_lock_metal.004_0
+            - ref:Fantasy Prison Cage Door_dup_6.Shape_cage_metal.016_0
+            - ref:Fantasy Prison Cage Door_dup_6.Shape_lock_metal.005_0
+            - ref:Fantasy Prison Cage Door_dup_7.Shape_cage_metal.019_0
+            - ref:Fantasy Prison Cage Door_dup_7.Shape_lock_metal.006_0
+            - ref:Fantasy Prison Cage Top.Shape_cage_metal.002_0
+            - ref:Fantasy Prison Cage Top.Shape_chain_metal.001_0
+            - ref:Fantasy Prison Cage Top_dup_2.Shape_cage_metal.005_01
+            - ref:Fantasy Prison Cage Top_dup_2.Shape_chain_metal.003_0
+            - ref:Fantasy Prison Cage Top_dup_3.Shape_cage_metal.008_0
+            - ref:Fantasy Prison Cage Top_dup_3.Shape_chain_metal.005_0
+            - ref:Fantasy Prison Cage Top_dup_4.Shape_cage_metal.011_0
+            - ref:Fantasy Prison Cage Top_dup_4.Shape_chain_metal.007_0
+            - ref:Fantasy Prison Cage Top_dup_5.Shape_cage_metal.014_01
+            - ref:Fantasy Prison Cage Top_dup_5.Shape_chain_metal.009_0
+            - ref:Fantasy Prison Cage Top_dup_6.Shape_cage_metal.017_0
+            - ref:Fantasy Prison Cage Top_dup_6.Shape_chain_metal.011_0
+            - ref:Fantasy Prison Cage Top_dup_7.Shape_cage_metal.020_0
+            - ref:Fantasy Prison Cage Top_dup_7.Shape_chain_metal.013_0
+            - ref:Fantasy Prison Cage.Shape_cage_metal_01
+            - ref:Fantasy Prison Cage.Shape_chain_metal_0
+            - ref:Fantasy Prison Cage_dup_2.Shape_cage_metal.003_0
+            - ref:Fantasy Prison Cage_dup_2.Shape_chain_metal.002_0
+            - ref:Fantasy Prison Cage_dup_3.Shape_cage_metal.006_0
+            - ref:Fantasy Prison Cage_dup_3.Shape_chain_metal.004_0
+            - ref:Fantasy Prison Cage_dup_4.Shape_cage_metal.009_0
+            - ref:Fantasy Prison Cage_dup_4.Shape_chain_metal.006_0
+            - ref:Fantasy Prison Cage_dup_5.Shape_cage_metal.012_0
+            - ref:Fantasy Prison Cage_dup_5.Shape_chain_metal.008_0
+            - ref:Fantasy Prison Cage_dup_6.Shape_cage_metal.015_0
+            - ref:Fantasy Prison Cage_dup_6.Shape_chain_metal.010_0
+            - ref:Fantasy Prison Cage_dup_7.Shape_cage_metal.018_0
+            - ref:Fantasy Prison Cage_dup_7.Shape_chain_metal.012_0
+            - ref:Fantasy Prison Ceiling.Shape_bars_0
+            - ref:Fantasy Prison Ceiling.Shape_ceiling_0
+            - ref:Fantasy Prison Ceiling.Shape_stone_ceiling_01
+            - ref:Fantasy Prison Door.Shape_metal_0
+            - ref:Fantasy Prison Door.Shape_wooden_door_0
+            - ref:Fantasy Prison Floor.Shape_floor_0
+            - ref:Fantasy Prison Lights1.Shape_light_0
+            - ref:Fantasy Prison Lights1.Shape_light_metal_0
+            - ref:Fantasy Prison Lights2.Shape_light.001_0
+            - ref:Fantasy Prison Lights2.Shape_light_metal.001_0
+            - ref:Fantasy Prison Lights3.Shape_light.002_0
+            - ref:Fantasy Prison Lights3.Shape_light_metal.002_0
+            - ref:Fantasy Prison Lights4.Shape_light.003_01
+            - ref:Fantasy Prison Lights4.Shape_light_metal.003_0
+            - ref:Fantasy Prison Wall1.Shape_Woodbeams_0
+            - ref:Fantasy Prison Wall1.Shape_beam_metal_0
+            - ref:Fantasy Prison Wall1.Shape_stonearch_0
+            - ref:Fantasy Prison Wall1.Shape_wall_0
+            - ref:Fantasy Prison Wall2.Shape_Woodbeams.001_0
+            - ref:Fantasy Prison Wall2.Shape_beam_metal.001_01
+            - ref:Fantasy Prison Wall2.Shape_metal.001_0
+            - ref:Fantasy Prison Wall2.Shape_stoneblocks_0
+            - ref:Fantasy Prison Wall2.Shape_wall.001_0
+            - ref:Fantasy Prison Wall3.Shape_Woodbeams.002_0
+            - ref:Fantasy Prison Wall3.Shape_beam_metal.002_0
+            - ref:Fantasy Prison Wall3.Shape_metal.002_0
+            - ref:Fantasy Prison Wall3.Shape_stoneblocks.001_0
+            - ref:Fantasy Prison Wall3.Shape_wall.002_0
+            - ref:Fantasy Prison Wall4.Shape_Woodbeams.003_0
+            - ref:Fantasy Prison Wall4.Shape_beam_metal.003_01
+            - ref:Fantasy Prison Wall4.Shape_metal.003_0
+            - ref:Fantasy Prison Wall4.Shape_stoneblocks.002_0
+            - ref:Fantasy Prison Wall4.Shape_wall.003_0
+        com.meta.components.Name:
+          name: prison_cages
+  com.meta.models.AssetRoot:
+    - components:
+        com.meta.components.AssetMetadata:
+          {}
+        com.meta.components.AssetRoot:
+          defaultScene: ref:Scene
+          scenes:
+            - ref:Scene
+  com.meta.models.Geometry:
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry74.bin
+          mode: Triangles
+      tag: Geometry74
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry73.bin
+          mode: Triangles
+      tag: Geometry73
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry72.bin
+          mode: Triangles
+      tag: Geometry72
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry71.bin
+          mode: Triangles
+      tag: Geometry71
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry70.bin
+          mode: Triangles
+      tag: Geometry70
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry69.bin
+          mode: Triangles
+      tag: Geometry69
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry68.bin
+          mode: Triangles
+      tag: Geometry68
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry67.bin
+          mode: Triangles
+      tag: Geometry67
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry66.bin
+          mode: Triangles
+      tag: Geometry66
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry65.bin
+          mode: Triangles
+      tag: Geometry65
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry64.bin
+          mode: Triangles
+      tag: Geometry64
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry63.bin
+          mode: Triangles
+      tag: Geometry63
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry62.bin
+          mode: Triangles
+      tag: Geometry62
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry61.bin
+          mode: Triangles
+      tag: Geometry61
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry60.bin
+          mode: Triangles
+      tag: Geometry60
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry59.bin
+          mode: Triangles
+      tag: Geometry59
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry58.bin
+          mode: Triangles
+      tag: Geometry58
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry57.bin
+          mode: Triangles
+      tag: Geometry57
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry56.bin
+          mode: Triangles
+      tag: Geometry56
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry55.bin
+          mode: Triangles
+      tag: Geometry55
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry54.bin
+          mode: Triangles
+      tag: Geometry54
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry53.bin
+          mode: Triangles
+      tag: Geometry53
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry52.bin
+          mode: Triangles
+      tag: Geometry52
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry51.bin
+          mode: Triangles
+      tag: Geometry51
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry50.bin
+          mode: Triangles
+      tag: Geometry50
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry49.bin
+          mode: Triangles
+      tag: Geometry49
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry48.bin
+          mode: Triangles
+      tag: Geometry48
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry47.bin
+          mode: Triangles
+      tag: Geometry47
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry46.bin
+          mode: Triangles
+      tag: Geometry46
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry45.bin
+          mode: Triangles
+      tag: Geometry45
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry44.bin
+          mode: Triangles
+      tag: Geometry44
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry43.bin
+          mode: Triangles
+      tag: Geometry43
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry42.bin
+          mode: Triangles
+      tag: Geometry42
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry41.bin
+          mode: Triangles
+      tag: Geometry41
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry40.bin
+          mode: Triangles
+      tag: Geometry40
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry39.bin
+          mode: Triangles
+      tag: Geometry39
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry38.bin
+          mode: Triangles
+      tag: Geometry38
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry37.bin
+          mode: Triangles
+      tag: Geometry37
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry36.bin
+          mode: Triangles
+      tag: Geometry36
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry35.bin
+          mode: Triangles
+      tag: Geometry35
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry34.bin
+          mode: Triangles
+      tag: Geometry34
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry33.bin
+          mode: Triangles
+      tag: Geometry33
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry32.bin
+          mode: Triangles
+      tag: Geometry32
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry31.bin
+          mode: Triangles
+      tag: Geometry31
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry30.bin
+          mode: Triangles
+      tag: Geometry30
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry29.bin
+          mode: Triangles
+      tag: Geometry29
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry28.bin
+          mode: Triangles
+      tag: Geometry28
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry27.bin
+          mode: Triangles
+      tag: Geometry27
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry26.bin
+          mode: Triangles
+      tag: Geometry26
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry25.bin
+          mode: Triangles
+      tag: Geometry25
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry24.bin
+          mode: Triangles
+      tag: Geometry24
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry23.bin
+          mode: Triangles
+      tag: Geometry23
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry22.bin
+          mode: Triangles
+      tag: Geometry22
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry21.bin
+          mode: Triangles
+      tag: Geometry21
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry20.bin
+          mode: Triangles
+      tag: Geometry20
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry19.bin
+          mode: Triangles
+      tag: Geometry19
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry18.bin
+          mode: Triangles
+      tag: Geometry18
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry17.bin
+          mode: Triangles
+      tag: Geometry17
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry16.bin
+          mode: Triangles
+      tag: Geometry16
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry15.bin
+          mode: Triangles
+      tag: Geometry15
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry14.bin
+          mode: Triangles
+      tag: Geometry14
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry13.bin
+          mode: Triangles
+      tag: Geometry13
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry12.bin
+          mode: Triangles
+      tag: Geometry12
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry11.bin
+          mode: Triangles
+      tag: Geometry11
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry10.bin
+          mode: Triangles
+      tag: Geometry10
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry9.bin
+          mode: Triangles
+      tag: Geometry9
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry8.bin
+          mode: Triangles
+      tag: Geometry8
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry7.bin
+          mode: Triangles
+      tag: Geometry7
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry6.bin
+          mode: Triangles
+      tag: Geometry6
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry5.bin
+          mode: Triangles
+      tag: Geometry5
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry4.bin
+          mode: Triangles
+      tag: Geometry4
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry3.bin
+          mode: Triangles
+      tag: Geometry3
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry2.bin
+          mode: Triangles
+      tag: Geometry2
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry1.bin
+          mode: Triangles
+      tag: Geometry1
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry.bin
+          mode: Triangles
+      tag: Geometry
+  com.meta.models.Image:
+    - components:
+        com.meta.components.Asset:
+          path: assets/image3.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image3
+      tag: image3
+    - components:
+        com.meta.components.Asset:
+          path: assets/image8.jpg
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/jpeg
+          width: 1024
+        com.meta.components.Name:
+          name: image8
+      tag: image8
+    - components:
+        com.meta.components.Asset:
+          path: assets/image19.jpg
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/jpeg
+          width: 1024
+        com.meta.components.Name:
+          name: image19
+      tag: image19
+    - components:
+        com.meta.components.Asset:
+          path: assets/image13.jpg
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/jpeg
+          width: 1024
+        com.meta.components.Name:
+          name: image13
+      tag: image13
+    - components:
+        com.meta.components.Asset:
+          path: assets/image16.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image16
+      tag: image16
+    - components:
+        com.meta.components.Asset:
+          path: assets/image20.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image20
+      tag: image20
+    - components:
+        com.meta.components.Asset:
+          path: assets/image0.jpg
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/jpeg
+          width: 1024
+        com.meta.components.Name:
+          name: image0
+      tag: image0
+    - components:
+        com.meta.components.Asset:
+          path: assets/image26.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image26
+      tag: image26
+    - components:
+        com.meta.components.Asset:
+          path: assets/image18.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image18
+      tag: image18
+    - components:
+        com.meta.components.Asset:
+          path: assets/image5.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image5
+      tag: image5
+    - components:
+        com.meta.components.Asset:
+          path: assets/image9.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image9
+      tag: image9
+    - components:
+        com.meta.components.Asset:
+          path: assets/image10.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image10
+      tag: image10
+    - components:
+        com.meta.components.Asset:
+          path: assets/image11.jpg
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/jpeg
+          width: 1024
+        com.meta.components.Name:
+          name: image11
+      tag: image11
+    - components:
+        com.meta.components.Asset:
+          path: assets/image14.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image14
+      tag: image14
+    - components:
+        com.meta.components.Asset:
+          path: assets/image6.jpg
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/jpeg
+          width: 1024
+        com.meta.components.Name:
+          name: image6
+      tag: image6
+    - components:
+        com.meta.components.Asset:
+          path: assets/image15.jpg
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/jpeg
+          width: 1024
+        com.meta.components.Name:
+          name: image15
+      tag: image15
+    - components:
+        com.meta.components.Asset:
+          path: assets/image7.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image7
+      tag: image7
+    - components:
+        com.meta.components.Asset:
+          path: assets/image12.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image12
+      tag: image12
+    - components:
+        com.meta.components.Asset:
+          path: assets/image17.jpg
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/jpeg
+          width: 1024
+        com.meta.components.Name:
+          name: image17
+      tag: image17
+    - components:
+        com.meta.components.Asset:
+          path: assets/image28.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image28
+      tag: image28
+    - components:
+        com.meta.components.Asset:
+          path: assets/image2.jpg
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/jpeg
+          width: 1024
+        com.meta.components.Name:
+          name: image2
+      tag: image2
+    - components:
+        com.meta.components.Asset:
+          path: assets/image23.jpg
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/jpeg
+          width: 1024
+        com.meta.components.Name:
+          name: image23
+      tag: image23
+    - components:
+        com.meta.components.Asset:
+          path: assets/image25.jpg
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/jpeg
+          width: 1024
+        com.meta.components.Name:
+          name: image25
+      tag: image25
+    - components:
+        com.meta.components.Asset:
+          path: assets/image24.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image24
+      tag: image24
+    - components:
+        com.meta.components.Asset:
+          path: assets/image27.jpg
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/jpeg
+          width: 1024
+        com.meta.components.Name:
+          name: image27
+      tag: image27
+    - components:
+        com.meta.components.Asset:
+          path: assets/image22.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image22
+      tag: image22
+    - components:
+        com.meta.components.Asset:
+          path: assets/image21.jpg
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/jpeg
+          width: 1024
+        com.meta.components.Name:
+          name: image21
+      tag: image21
+    - components:
+        com.meta.components.Asset:
+          path: assets/image4.jpg
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/jpeg
+          width: 1024
+        com.meta.components.Name:
+          name: image4
+      tag: image4
+    - components:
+        com.meta.components.Asset:
+          path: assets/image1.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image1
+      tag: image1
+  com.meta.models.Material:
+    - uri: docref:materials/wooden_door.metaspatialmaterial
+      tag: wooden_door
+    - uri: docref:materials/beam_metal.metaspatialmaterial
+      tag: beam_metal.001
+    - uri: docref:materials/light_metal.metaspatialmaterial
+      tag: light_metal
+    - uri: docref:materials/chain_metal.metaspatialmaterial
+      tag: chain_metal.006
+    - uri: docref:materials/light.metaspatialmaterial
+      tag: light.001
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.007
+    - uri: docref:materials/lock_metal.metaspatialmaterial
+      tag: lock_metal.006
+    - uri: docref:materials/chain_metal.metaspatialmaterial
+      tag: chain_metal.012
+    - uri: docref:materials/metal.metaspatialmaterial
+      tag: metal.003
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.003
+    - uri: docref:materials/chain_metal.metaspatialmaterial
+      tag: chain_metal.003
+    - uri: docref:materials/chain_metal.metaspatialmaterial
+      tag: chain_metal.009
+    - uri: docref:materials/light_metal.metaspatialmaterial
+      tag: light_metal.003
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.002
+    - uri: docref:materials/metal.metaspatialmaterial
+      tag: metal
+    - uri: docref:materials/bars.metaspatialmaterial
+      tag: bars
+    - uri: docref:materials/beam_metal.metaspatialmaterial
+      tag: beam_metal.002
+    - uri: docref:materials/chain_metal.metaspatialmaterial
+      tag: chain_metal.004
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.010
+    - uri: docref:materials/chain_metal.metaspatialmaterial
+      tag: chain_metal.011
+    - uri: docref:materials/lock_metal.metaspatialmaterial
+      tag: lock_metal.001
+    - uri: docref:materials/lock_metal.metaspatialmaterial
+      tag: lock_metal.004
+    - uri: docref:materials/lock_metal.metaspatialmaterial
+      tag: lock_metal
+    - uri: docref:materials/stone_ceiling.metaspatialmaterial
+      tag: stone_ceiling
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.008
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.019
+    - uri: docref:materials/chain_metal.metaspatialmaterial
+      tag: chain_metal.008
+    - uri: docref:materials/lock_metal.metaspatialmaterial
+      tag: lock_metal.002
+    - uri: docref:materials/ceiling.metaspatialmaterial
+      tag: ceiling
+    - uri: docref:materials/floor.metaspatialmaterial
+      tag: floor
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.014
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.012
+    - uri: docref:materials/lock_metal.metaspatialmaterial
+      tag: lock_metal.005
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.013
+    - uri: docref:materials/Woodbeams.metaspatialmaterial
+      tag: Woodbeams
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.015
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.016
+    - uri: docref:materials/Woodbeams.metaspatialmaterial
+      tag: Woodbeams.002
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.006
+    - uri: docref:materials/chain_metal.metaspatialmaterial
+      tag: chain_metal.010
+    - uri: docref:materials/stonearch.metaspatialmaterial
+      tag: stonearch
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.017
+    - uri: docref:materials/chain_metal.metaspatialmaterial
+      tag: chain_metal
+    - uri: docref:materials/chain_metal.metaspatialmaterial
+      tag: chain_metal.005
+    - uri: docref:materials/stoneblocks.metaspatialmaterial
+      tag: stoneblocks.001
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.020
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.018
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.009
+    - uri: docref:materials/chain_metal.metaspatialmaterial
+      tag: chain_metal.013
+    - uri: docref:materials/stoneblocks.metaspatialmaterial
+      tag: stoneblocks
+    - uri: docref:materials/wall.metaspatialmaterial
+      tag: wall.003
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.001
+    - uri: docref:materials/lock_metal.metaspatialmaterial
+      tag: lock_metal.003
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.005
+    - uri: docref:materials/metal.metaspatialmaterial
+      tag: metal.002
+    - uri: docref:materials/chain_metal.metaspatialmaterial
+      tag: chain_metal.001
+    - uri: docref:materials/beam_metal.metaspatialmaterial
+      tag: beam_metal
+    - uri: docref:materials/chain_metal.metaspatialmaterial
+      tag: chain_metal.007
+    - uri: docref:materials/metal.metaspatialmaterial
+      tag: metal.001
+    - uri: docref:materials/light.metaspatialmaterial
+      tag: light.003
+    - uri: docref:materials/Woodbeams.metaspatialmaterial
+      tag: Woodbeams.001
+    - uri: docref:materials/light_metal.metaspatialmaterial
+      tag: light_metal.001
+    - uri: docref:materials/wall.metaspatialmaterial
+      tag: wall
+    - uri: docref:materials/light.metaspatialmaterial
+      tag: light.002
+    - uri: docref:materials/stoneblocks.metaspatialmaterial
+      tag: stoneblocks.002
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.004
+    - uri: docref:materials/wall.metaspatialmaterial
+      tag: wall.001
+    - uri: docref:materials/beam_metal.metaspatialmaterial
+      tag: beam_metal.003
+    - uri: docref:materials/light.metaspatialmaterial
+      tag: light
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal.011
+    - uri: docref:materials/Woodbeams.metaspatialmaterial
+      tag: Woodbeams.003
+    - uri: docref:materials/wall.metaspatialmaterial
+      tag: wall.002
+    - uri: docref:materials/chain_metal.metaspatialmaterial
+      tag: chain_metal.002
+    - uri: docref:materials/light_metal.metaspatialmaterial
+      tag: light_metal.002
+    - uri: docref:materials/cage_metal.metaspatialmaterial
+      tag: cage_metal
+  com.meta.models.Mesh:
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive36
+        com.meta.components.Name:
+          name: Fantasy Prison Door.Shape_wooden_door_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Door.Shape_wooden_door_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive28
+        com.meta.components.Name:
+          name: Fantasy Prison Cage.Shape_cage_metal_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage.Shape_cage_metal_01
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive1
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top.Shape_chain_metal.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Top.Shape_chain_metal.001_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive53
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_4.Shape_cage_metal.010_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Door_dup_4.Shape_cage_metal.010_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive62
+        com.meta.components.Name:
+          name: Fantasy Prison Ceiling.Shape_bars_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Ceiling.Shape_bars_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive49
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_2.Shape_cage_metal.005_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Top_dup_2.Shape_cage_metal.005_01
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive5
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_5.Shape_cage_metal.014_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Top_dup_5.Shape_cage_metal.014_01
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive66
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_2.Shape_lock_metal.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Door_dup_2.Shape_lock_metal.001_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive11
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_4.Shape_chain_metal.007_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Top_dup_4.Shape_chain_metal.007_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive48
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top.Shape_cage_metal.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Top.Shape_cage_metal.002_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive69
+        com.meta.components.Name:
+          name: Fantasy Prison Wall3.Shape_beam_metal.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall3.Shape_beam_metal.002_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive40
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_3.Shape_cage_metal.007_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Door_dup_3.Shape_cage_metal.007_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive13
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_7.Shape_cage_metal.020_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Top_dup_7.Shape_cage_metal.020_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive30
+        com.meta.components.Name:
+          name: Fantasy Prison Wall4.Shape_beam_metal.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall4.Shape_beam_metal.003_01
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive20
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_2.Shape_cage_metal.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage_dup_2.Shape_cage_metal.003_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive37
+        com.meta.components.Name:
+          name: Fantasy Prison Wall2.Shape_metal.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall2.Shape_metal.001_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive31
+        com.meta.components.Name:
+          name: Fantasy Prison Lights2.Shape_light_metal.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Lights2.Shape_light_metal.001_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive2
+        com.meta.components.Name:
+          name: Fantasy Prison Wall1.Shape_wall_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall1.Shape_wall_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive3
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_4.Shape_lock_metal.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Door_dup_4.Shape_lock_metal.003_01
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive9
+        com.meta.components.Name:
+          name: Fantasy Prison Wall2.Shape_stoneblocks_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall2.Shape_stoneblocks_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive68
+        com.meta.components.Name:
+          name: Fantasy Prison Cage.Shape_chain_metal_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage.Shape_chain_metal_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive35
+        com.meta.components.Name:
+          name: Fantasy Prison Wall1.Shape_stonearch_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall1.Shape_stonearch_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive4
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_4.Shape_cage_metal.011_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Top_dup_4.Shape_cage_metal.011_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive15
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_7.Shape_chain_metal.012_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage_dup_7.Shape_chain_metal.012_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive61
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_5.Shape_lock_metal.004_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Door_dup_5.Shape_lock_metal.004_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive8
+        com.meta.components.Name:
+          name: Fantasy Prison Wall4.Shape_Woodbeams.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall4.Shape_Woodbeams.003_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive16
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_3.Shape_chain_metal.004_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage_dup_3.Shape_chain_metal.004_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive18
+        com.meta.components.Name:
+          name: Fantasy Prison Ceiling.Shape_ceiling_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Ceiling.Shape_ceiling_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive45
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_4.Shape_chain_metal.006_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage_dup_4.Shape_chain_metal.006_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive38
+        com.meta.components.Name:
+          name: Fantasy Prison Ceiling.Shape_stone_ceiling_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Ceiling.Shape_stone_ceiling_01
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive70
+        com.meta.components.Name:
+          name: Fantasy Prison Wall1.Shape_Woodbeams_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall1.Shape_Woodbeams_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive58
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_5.Shape_cage_metal.012_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage_dup_5.Shape_cage_metal.012_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive56
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_5.Shape_chain_metal.008_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage_dup_5.Shape_chain_metal.008_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive67
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_4.Shape_cage_metal.009_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage_dup_4.Shape_cage_metal.009_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive42
+        com.meta.components.Name:
+          name: Fantasy Prison Door.Shape_metal_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Door.Shape_metal_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive24
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_7.Shape_cage_metal.018_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage_dup_7.Shape_cage_metal.018_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive7
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_5.Shape_chain_metal.009_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Top_dup_5.Shape_chain_metal.009_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive74
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_7.Shape_cage_metal.019_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Door_dup_7.Shape_cage_metal.019_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive52
+        com.meta.components.Name:
+          name: Fantasy Prison Lights3.Shape_light.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Lights3.Shape_light.002_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive51
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_3.Shape_chain_metal.005_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Top_dup_3.Shape_chain_metal.005_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive71
+        com.meta.components.Name:
+          name: Fantasy Prison Lights4.Shape_light.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Lights4.Shape_light.003_01
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive50
+        com.meta.components.Name:
+          name: Fantasy Prison Wall3.Shape_wall.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall3.Shape_wall.002_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive43
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_7.Shape_chain_metal.013_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Top_dup_7.Shape_chain_metal.013_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive65
+        com.meta.components.Name:
+          name: Fantasy Prison Wall3.Shape_Woodbeams.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall3.Shape_Woodbeams.002_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive12
+        com.meta.components.Name:
+          name: Fantasy Prison Lights1.Shape_light_metal_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Lights1.Shape_light_metal_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive33
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_2.Shape_cage_metal.004_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Door_dup_2.Shape_cage_metal.004_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive6
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_3.Shape_cage_metal.008_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Top_dup_3.Shape_cage_metal.008_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive41
+        com.meta.components.Name:
+          name: Fantasy Prison Wall4.Shape_stoneblocks.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall4.Shape_stoneblocks.002_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive47
+        com.meta.components.Name:
+          name: Fantasy Prison Lights2.Shape_light.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Lights2.Shape_light.001_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive46
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_2.Shape_chain_metal.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage_dup_2.Shape_chain_metal.002_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive55
+        com.meta.components.Name:
+          name: Fantasy Prison Wall2.Shape_beam_metal.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall2.Shape_beam_metal.001_01
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_2.Shape_chain_metal.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Top_dup_2.Shape_chain_metal.003_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive72
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door.Shape_cage_metal.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Door.Shape_cage_metal.001_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive44
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_3.Shape_lock_metal.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Door_dup_3.Shape_lock_metal.002_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive60
+        com.meta.components.Name:
+          name: Fantasy Prison Lights4.Shape_light_metal.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Lights4.Shape_light_metal.003_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive23
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_7.Shape_lock_metal.006_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Door_dup_7.Shape_lock_metal.006_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive17
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_3.Shape_cage_metal.006_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage_dup_3.Shape_cage_metal.006_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive14
+        com.meta.components.Name:
+          name: Fantasy Prison Wall1.Shape_beam_metal_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall1.Shape_beam_metal_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive39
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_6.Shape_chain_metal.010_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage_dup_6.Shape_chain_metal.010_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive27
+        com.meta.components.Name:
+          name: Fantasy Prison Lights3.Shape_light_metal.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Lights3.Shape_light_metal.002_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive10
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_6.Shape_cage_metal.016_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Door_dup_6.Shape_cage_metal.016_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive32
+        com.meta.components.Name:
+          name: Fantasy Prison Wall4.Shape_metal.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall4.Shape_metal.003_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive26
+        com.meta.components.Name:
+          name: Fantasy Prison Wall2.Shape_wall.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall2.Shape_wall.001_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive64
+        com.meta.components.Name:
+          name: Fantasy Prison Cage_dup_6.Shape_cage_metal.015_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage_dup_6.Shape_cage_metal.015_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive54
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_6.Shape_chain_metal.011_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Top_dup_6.Shape_chain_metal.011_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive63
+        com.meta.components.Name:
+          name: Fantasy Prison Wall3.Shape_stoneblocks.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall3.Shape_stoneblocks.001_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive29
+        com.meta.components.Name:
+          name: Fantasy Prison Wall3.Shape_metal.002_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall3.Shape_metal.002_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive73
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_6.Shape_lock_metal.005_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Door_dup_6.Shape_lock_metal.005_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive21
+        com.meta.components.Name:
+          name: Fantasy Prison Wall2.Shape_Woodbeams.001_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall2.Shape_Woodbeams.001_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive59
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door.Shape_lock_metal_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Door.Shape_lock_metal_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive57
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Door_dup_5.Shape_cage_metal.013_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Door_dup_5.Shape_cage_metal.013_01
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive34
+        com.meta.components.Name:
+          name: Fantasy Prison Floor.Shape_floor_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Floor.Shape_floor_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive25
+        com.meta.components.Name:
+          name: Fantasy Prison Lights1.Shape_light_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Lights1.Shape_light_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive19
+        com.meta.components.Name:
+          name: Fantasy Prison Wall4.Shape_wall.003_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Wall4.Shape_wall.003_0
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive22
+        com.meta.components.Name:
+          name: Fantasy Prison Cage Top_dup_6.Shape_cage_metal.017_0
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Fantasy Prison Cage Top_dup_6.Shape_cage_metal.017_0
+  com.meta.models.Primitive:
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry66
+          material: ref:cage_metal.019
+      tag: Primitive74
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry29
+          material: ref:lock_metal.005
+      tag: Primitive73
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry5
+          material: ref:cage_metal.001
+      tag: Primitive72
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry62
+          material: ref:light.003
+      tag: Primitive71
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry28
+          material: ref:Woodbeams
+      tag: Primitive70
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry37
+          material: ref:beam_metal.002
+      tag: Primitive69
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry20
+          material: ref:chain_metal
+      tag: Primitive68
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry74
+          material: ref:cage_metal.009
+      tag: Primitive67
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry73
+          material: ref:lock_metal.001
+      tag: Primitive66
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry71
+          material: ref:Woodbeams.002
+      tag: Primitive65
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry48
+          material: ref:cage_metal.015
+      tag: Primitive64
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry63
+          material: ref:stoneblocks.001
+      tag: Primitive63
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry14
+          material: ref:bars
+      tag: Primitive62
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry70
+          material: ref:lock_metal.004
+      tag: Primitive61
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry68
+          material: ref:light_metal.003
+      tag: Primitive60
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry9
+          material: ref:lock_metal
+      tag: Primitive59
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry33
+          material: ref:cage_metal.012
+      tag: Primitive58
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry65
+          material: ref:cage_metal.013
+      tag: Primitive57
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry2
+          material: ref:chain_metal.008
+      tag: Primitive56
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry31
+          material: ref:beam_metal.001
+      tag: Primitive55
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry18
+          material: ref:chain_metal.011
+      tag: Primitive54
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry36
+          material: ref:cage_metal.010
+      tag: Primitive53
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry64
+          material: ref:light.002
+      tag: Primitive52
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry19
+          material: ref:chain_metal.005
+      tag: Primitive51
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry59
+          material: ref:wall.002
+      tag: Primitive50
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry13
+          material: ref:cage_metal.005
+      tag: Primitive49
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry21
+          material: ref:cage_metal.002
+      tag: Primitive48
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry26
+          material: ref:light.001
+      tag: Primitive47
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry57
+          material: ref:chain_metal.002
+      tag: Primitive46
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry67
+          material: ref:chain_metal.006
+      tag: Primitive45
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry54
+          material: ref:lock_metal.002
+      tag: Primitive44
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry24
+          material: ref:chain_metal.013
+      tag: Primitive43
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry34
+          material: ref:metal
+      tag: Primitive42
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry30
+          material: ref:stoneblocks.002
+      tag: Primitive41
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry60
+          material: ref:cage_metal.007
+      tag: Primitive40
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry22
+          material: ref:chain_metal.010
+      tag: Primitive39
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry11
+          material: ref:stone_ceiling
+      tag: Primitive38
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry35
+          material: ref:metal.001
+      tag: Primitive37
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry1
+          material: ref:wooden_door
+      tag: Primitive36
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry45
+          material: ref:stonearch
+      tag: Primitive35
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry4
+          material: ref:floor
+      tag: Primitive34
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry3
+          material: ref:cage_metal.004
+      tag: Primitive33
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry27
+          material: ref:metal.003
+      tag: Primitive32
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry51
+          material: ref:light_metal.001
+      tag: Primitive31
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry6
+          material: ref:beam_metal.003
+      tag: Primitive30
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry46
+          material: ref:metal.002
+      tag: Primitive29
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry16
+          material: ref:cage_metal
+      tag: Primitive28
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry47
+          material: ref:light_metal.002
+      tag: Primitive27
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry38
+          material: ref:wall.001
+      tag: Primitive26
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry32
+          material: ref:light
+      tag: Primitive25
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry8
+          material: ref:cage_metal.018
+      tag: Primitive24
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry
+          material: ref:lock_metal.006
+      tag: Primitive23
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry43
+          material: ref:cage_metal.017
+      tag: Primitive22
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry17
+          material: ref:Woodbeams.001
+      tag: Primitive21
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry40
+          material: ref:cage_metal.003
+      tag: Primitive20
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry44
+          material: ref:wall.003
+      tag: Primitive19
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry39
+          material: ref:ceiling
+      tag: Primitive18
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry53
+          material: ref:cage_metal.006
+      tag: Primitive17
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry12
+          material: ref:chain_metal.004
+      tag: Primitive16
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry49
+          material: ref:chain_metal.012
+      tag: Primitive15
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry52
+          material: ref:beam_metal
+      tag: Primitive14
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry50
+          material: ref:cage_metal.020
+      tag: Primitive13
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry56
+          material: ref:light_metal
+      tag: Primitive12
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry23
+          material: ref:chain_metal.007
+      tag: Primitive11
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry58
+          material: ref:cage_metal.016
+      tag: Primitive10
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry55
+          material: ref:stoneblocks
+      tag: Primitive9
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry69
+          material: ref:Woodbeams.003
+      tag: Primitive8
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry61
+          material: ref:chain_metal.009
+      tag: Primitive7
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry25
+          material: ref:cage_metal.008
+      tag: Primitive6
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry42
+          material: ref:cage_metal.014
+      tag: Primitive5
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry15
+          material: ref:cage_metal.011
+      tag: Primitive4
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry72
+          material: ref:lock_metal.003
+      tag: Primitive3
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry10
+          material: ref:wall
+      tag: Primitive2
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry7
+          material: ref:chain_metal.001
+      tag: Primitive1
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry41
+          material: ref:chain_metal.003
+      tag: Primitive
+  com.meta.models.Sampler:
+    - components:
+        com.meta.components.Name:
+          name: sampler29
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: LinearMipmapLinear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: sampler29
+  com.meta.models.Texture:
+    - uri: docref:textures/texture41.metaspatialtexture
+      tag: texture41
+    - uri: docref:textures/texture34.metaspatialtexture
+      tag: texture34
+    - uri: docref:textures/texture42.metaspatialtexture
+      tag: texture42
+    - uri: docref:textures/texture49.metaspatialtexture
+      tag: texture49
+    - uri: docref:textures/texture47.metaspatialtexture
+      tag: texture47
+    - uri: docref:textures/texture50.metaspatialtexture
+      tag: texture50
+    - uri: docref:textures/texture30.metaspatialtexture
+      tag: texture30
+    - uri: docref:textures/texture51.metaspatialtexture
+      tag: texture51
+    - uri: docref:textures/texture35.metaspatialtexture
+      tag: texture35
+    - uri: docref:textures/texture52.metaspatialtexture
+      tag: texture52
+    - uri: docref:textures/texture36.metaspatialtexture
+      tag: texture36
+    - uri: docref:textures/texture37.metaspatialtexture
+      tag: texture37
+    - uri: docref:textures/texture57.metaspatialtexture
+      tag: texture57
+    - uri: docref:textures/texture58.metaspatialtexture
+      tag: texture58
+    - uri: docref:textures/texture48.metaspatialtexture
+      tag: texture48
+    - uri: docref:textures/texture54.metaspatialtexture
+      tag: texture54
+    - uri: docref:textures/texture43.metaspatialtexture
+      tag: texture43
+    - uri: docref:textures/texture44.metaspatialtexture
+      tag: texture44
+    - uri: docref:textures/texture38.metaspatialtexture
+      tag: texture38
+    - uri: docref:textures/texture55.metaspatialtexture
+      tag: texture55
+    - uri: docref:textures/texture56.metaspatialtexture
+      tag: texture56
+    - uri: docref:textures/texture46.metaspatialtexture
+      tag: texture46
+    - uri: docref:textures/texture31.metaspatialtexture
+      tag: texture31
+    - uri: docref:textures/texture53.metaspatialtexture
+      tag: texture53
+    - uri: docref:textures/texture39.metaspatialtexture
+      tag: texture39
+    - uri: docref:textures/texture33.metaspatialtexture
+      tag: texture33
+    - uri: docref:textures/texture32.metaspatialtexture
+      tag: texture32
+    - uri: docref:textures/texture45.metaspatialtexture
+      tag: texture45
+    - uri: docref:textures/texture40.metaspatialtexture
+      tag: texture40
+metadata:
+  version: 1.35

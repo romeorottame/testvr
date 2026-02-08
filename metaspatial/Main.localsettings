@@ -1,0 +1,9 @@
+data:
+  tabs:
+    - Bambu3
+    - Cover
+    - Cube
+    - deskLamp
+    - Composition
+    - environmentDesk
+  current_tab: Composition

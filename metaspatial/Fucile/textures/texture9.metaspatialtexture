@@ -1,0 +1,9 @@
+entities:
+  components:
+    com.meta.components.Name:
+      name: texture9
+    com.meta.components.Texture:
+      image: ref:image1
+      sampler: ref:sampler7
+metadata:
+  version: 1.35

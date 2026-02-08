@@ -1,0 +1,292 @@
+entities:
+  com.meta.models.Scene:
+    - components:
+        com.meta.components.Name:
+          {}
+        com.meta.components.Scene:
+          nodes:
+            - ref:prison_cages
+            - ref:welcomePanel
+            - ref:plantSansevieria
+            - ref:robot
+            - ref:Environment
+            - ref:Fucile duplicate duplicate
+            - ref:Bambu3
+            - ref:Bambu3 duplicate
+            - ref:Bambu3 duplicate duplicate
+      tag: Scene
+  com.meta.models.SceneNode:
+    - components:
+        com.iwsdk.components.LocomotionEnvironment:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:environmentDesk/Main.metaspatialobj
+        com.meta.components.Name:
+          name: Environment
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0
+            - 3.14159274
+            - 0
+            - 0
+          rotation.format: Euler
+          scale:
+            - 1
+            - 1
+            - 1
+          translation:
+            - 0
+            - -0.106921583
+            - 0
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: Environment
+    - components:
+        com.iwsdk.components.AudioSource:
+          maxInstances: 3
+          src: /audio/chime.mp3
+          playbackMode: 3
+        com.iwsdk.components.Interactable:
+          {}
+        com.iwsdk.components.Robot:
+          {}
+        com.iwsdk.components.Rotator:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:robot/Main.metaspatialobj
+        com.meta.components.Name:
+          name: robot
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 0.5
+            - 0.5
+            - 0.5
+          translation:
+            - -1.20000005
+            - 0.949999988
+            - -1.79999995
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: robot
+    - components:
+        com.iwsdk.components.DistanceGrabbable:
+          movementMode: 0
+        com.iwsdk.components.Interactable:
+          {}
+        com.iwsdk.components.Rotator:
+          speed: 0.40000000000000002
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:plantSansevieria/Main.metaspatialobj
+        com.meta.components.Name:
+          name: plantSansevieria
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 1
+            - 1
+            - 1
+          translation:
+            - 0.790343285
+            - 0.850000024
+            - -1.79024613
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: plantSansevieria
+    - components:
+        com.iwsdk.components.Interactable:
+          {}
+        com.iwsdk.components.PanelUI:
+          config: ./ui/welcome.uikitml
+        com.iwsdk.components.ScreenSpace:
+          left: 20px
+          top: 20px
+          height: 20%
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: welcomePanel
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.972079515
+            - -0.234651834
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 0.400000006
+            - 0.400000006
+            - 1
+          translation:
+            - -1.4344058
+            - 1.20953429
+            - -1.37551022
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: welcomePanel
+    - components:
+        com.iwsdk.components.DistanceGrabbable:
+          {}
+        com.iwsdk.components.Interactable:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:Fucile/Main.metaspatialobj
+        com.meta.components.Name:
+          name: Fucile duplicate duplicate
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 1
+            - 1
+            - 1
+          translation:
+            - -0.998809576
+            - 1.26390171
+            - -1.73194361
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: Fucile duplicate duplicate
+    - components:
+        com.iwsdk.components.Interactable:
+          {}
+        com.iwsdk.components.Printer:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:Bambu3/Main.metaspatialobj
+        com.meta.components.Name:
+          name: Bambu3
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 2
+            - 2
+            - 2
+          translation:
+            - -0.561240435
+            - 1.14297259
+            - -1.7822727
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: Bambu3
+    - components:
+        com.iwsdk.components.LocomotionEnvironment:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:prison_cages/Main.metaspatialobj
+        com.meta.components.Name:
+          name: prison_cages
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 3
+            - 3
+            - 3
+          translation:
+            - 0
+            - -0.0186798573
+            - -2.5918541
+          componentVersion: 1
+        com.meta.components.Visibility:
+          {}
+      tag: prison_cages
+    - components:
+        com.iwsdk.components.Interactable:
+          {}
+        com.iwsdk.components.Printer:
+          active: false
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:Bambu3/Main.metaspatialobj
+        com.meta.components.Name:
+          name: Bambu3 duplicate
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 2
+            - 2
+            - 2
+          translation:
+            - 0.114541054
+            - 1.14297259
+            - -1.7822727
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: Bambu3 duplicate
+    - components:
+        com.iwsdk.components.Interactable:
+          {}
+        com.iwsdk.components.Printer:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:Bambu3/Main.metaspatialobj
+        com.meta.components.Name:
+          name: Bambu3 duplicate duplicate
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 2
+            - 2
+            - 2
+          translation:
+            - 0.801056623
+            - 1.14297259
+            - -1.7822727
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: Bambu3 duplicate duplicate
+metadata:
+  version: 1.35

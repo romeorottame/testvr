@@ -1,0 +1,479 @@
+scene: docref:Main.scene
+entities:
+  com.meta.models.AssetFolder:
+    - components:
+        com.meta.components.AssetFolder:
+          assets:
+            - ref:image0
+            - ref:image1
+            - ref:image2
+            - ref:image3
+            - ref:image4
+            - ref:image5
+            - ref:image6
+            - ref:material15
+            - ref:material16
+            - ref:material17
+            - ref:material18
+            - ref:material19
+            - ref:material20
+            - ref:material21
+            - ref:material22
+            - ref:material23
+            - ref:material24
+            - ref:material25
+            - ref:material26
+            - ref:material27
+            - ref:material28
+            - ref:mesh29
+            - ref:mesh30
+            - ref:mesh31
+            - ref:mesh32
+            - ref:mesh33
+            - ref:mesh34
+            - ref:mesh35
+            - ref:mesh36
+            - ref:mesh38
+            - ref:mesh39
+            - ref:mesh40
+            - ref:mesh41
+            - ref:mesh42
+        com.meta.components.Name:
+          name: Bambu3
+  com.meta.models.AssetRoot:
+    - components:
+        com.meta.components.AssetMetadata:
+          {}
+        com.meta.components.AssetRoot:
+          defaultScene: ref:Scene
+          scenes:
+            - ref:Scene
+  com.meta.models.Geometry:
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry13.bin
+          mode: Triangles
+      tag: Geometry13
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry12.bin
+          mode: Triangles
+      tag: Geometry12
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry11.bin
+          mode: Triangles
+      tag: Geometry11
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry10.bin
+          mode: Triangles
+      tag: Geometry10
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry9.bin
+          mode: Triangles
+      tag: Geometry9
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry8.bin
+          mode: Triangles
+      tag: Geometry8
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry7.bin
+          mode: Triangles
+      tag: Geometry7
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry6.bin
+          mode: Triangles
+      tag: Geometry6
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry5.bin
+          mode: Triangles
+      tag: Geometry5
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry4.bin
+          mode: Triangles
+      tag: Geometry4
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry3.bin
+          mode: Triangles
+      tag: Geometry3
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry2.bin
+          mode: Triangles
+      tag: Geometry2
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry.bin
+          mode: Triangles
+      tag: Geometry
+  com.meta.models.Image:
+    - components:
+        com.meta.components.Asset:
+          path: assets/image1.png
+        com.meta.components.Image:
+          height: 4096
+          mimeType: image/png
+          width: 4096
+        com.meta.components.Name:
+          name: image1
+      tag: image1
+    - components:
+        com.meta.components.Asset:
+          path: assets/image2.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image2
+      tag: image2
+    - components:
+        com.meta.components.Asset:
+          path: assets/image0.png
+        com.meta.components.Image:
+          height: 4096
+          mimeType: image/png
+          width: 4096
+        com.meta.components.Name:
+          name: image0
+      tag: image0
+    - components:
+        com.meta.components.Asset:
+          path: assets/image6.png
+        com.meta.components.Image:
+          height: 2048
+          mimeType: image/png
+          width: 2048
+        com.meta.components.Name:
+          name: image6
+      tag: image6
+    - components:
+        com.meta.components.Asset:
+          path: assets/image4.png
+        com.meta.components.Image:
+          height: 2048
+          mimeType: image/png
+          width: 2048
+        com.meta.components.Name:
+          name: image4
+      tag: image4
+    - components:
+        com.meta.components.Asset:
+          path: assets/image5.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image5
+      tag: image5
+    - components:
+        com.meta.components.Asset:
+          path: assets/image3.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: image3
+      tag: image3
+  com.meta.models.Material:
+    - uri: docref:materials/material21.metaspatialmaterial
+      tag: material21
+    - uri: docref:materials/material27.metaspatialmaterial
+      tag: material27
+    - uri: docref:materials/material23.metaspatialmaterial
+      tag: material23
+    - uri: docref:materials/material15.metaspatialmaterial
+      tag: material15
+    - uri: docref:materials/material28.metaspatialmaterial
+      tag: material28
+    - uri: docref:materials/material25.metaspatialmaterial
+      tag: material25
+    - uri: docref:materials/material20.metaspatialmaterial
+      tag: material20
+    - uri: docref:materials/material22.metaspatialmaterial
+      tag: material22
+    - uri: docref:materials/material16.metaspatialmaterial
+      tag: material16
+    - uri: docref:materials/material19.metaspatialmaterial
+      tag: material19
+    - uri: docref:materials/material26.metaspatialmaterial
+      tag: material26
+    - uri: docref:materials/material24.metaspatialmaterial
+      tag: material24
+    - uri: docref:materials/material17.metaspatialmaterial
+      tag: material17
+    - uri: docref:materials/material18.metaspatialmaterial
+      tag: material18
+  com.meta.models.Mesh:
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive9
+        com.meta.components.Name:
+          name: mesh36
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: mesh36
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive7
+        com.meta.components.Name:
+          name: mesh32
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: mesh32
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive2
+        com.meta.components.Name:
+          name: mesh33
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: mesh33
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive10
+        com.meta.components.Name:
+          name: mesh39
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: mesh39
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive3
+        com.meta.components.Name:
+          name: mesh31
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: mesh31
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive8
+        com.meta.components.Name:
+          name: mesh34
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: mesh34
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive5
+        com.meta.components.Name:
+          name: mesh35
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: mesh35
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive12
+        com.meta.components.Name:
+          name: mesh30
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: mesh30
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive1
+        com.meta.components.Name:
+          name: mesh41
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: mesh41
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive13
+        com.meta.components.Name:
+          name: mesh40
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: mesh40
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive4
+        com.meta.components.Name:
+          name: mesh38
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: mesh38
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive6
+        com.meta.components.Name:
+          name: mesh29
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: mesh29
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive
+        com.meta.components.Name:
+          name: mesh42
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: mesh42
+  com.meta.models.Primitive:
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry4
+          material: ref:material26
+      tag: Primitive13
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry11
+          material: ref:material16
+      tag: Primitive12
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry2
+          material: ref:material25
+      tag: Primitive10
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry
+          material: ref:material22
+      tag: Primitive9
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry10
+          material: ref:material20
+      tag: Primitive8
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry13
+          material: ref:material18
+      tag: Primitive7
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry8
+          material: ref:material15
+      tag: Primitive6
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry5
+          material: ref:material21
+      tag: Primitive5
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry6
+          material: ref:material24
+      tag: Primitive4
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry3
+          material: ref:material17
+      tag: Primitive3
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry12
+          material: ref:material19
+      tag: Primitive2
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry9
+          material: ref:material27
+      tag: Primitive1
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry7
+          material: ref:material28
+      tag: Primitive
+  com.meta.models.Sampler:
+    - components:
+        com.meta.components.Name:
+          name: sampler7
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: LinearMipmapLinear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: sampler7
+  com.meta.models.Texture:
+    - uri: docref:textures/texture10.metaspatialtexture
+      tag: texture10
+    - uri: docref:textures/texture14.metaspatialtexture
+      tag: texture14
+    - uri: docref:textures/texture12.metaspatialtexture
+      tag: texture12
+    - uri: docref:textures/texture9.metaspatialtexture
+      tag: texture9
+    - uri: docref:textures/texture8.metaspatialtexture
+      tag: texture8
+    - uri: docref:textures/texture13.metaspatialtexture
+      tag: texture13
+    - uri: docref:textures/texture11.metaspatialtexture
+      tag: texture11
+metadata:
+  version: 1.35

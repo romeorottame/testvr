@@ -1,0 +1,6 @@
+<ComponentSchema packageName="com.iwsdk.components">
+  <Component name="Rotator" description="EliCS component: Rotator">
+    <FloatAttribute name="speed" defaultValue="1f"/>
+    <BooleanAttribute name="active" defaultValue="true"/>
+  </Component>
+</ComponentSchema>

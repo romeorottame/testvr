@@ -1,0 +1,5 @@
+<ComponentSchema packageName="com.iwsdk.components">
+  <Component name="Printer" description="EliCS component: Printer">
+    <BooleanAttribute name="active" defaultValue="true"/>
+  </Component>
+</ComponentSchema>

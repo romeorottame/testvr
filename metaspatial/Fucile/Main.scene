@@ -1,0 +1,164 @@
+entities:
+  com.meta.models.Scene:
+    - components:
+        com.meta.components.Name:
+          {}
+        com.meta.components.Scene:
+          nodes:
+            - ref:Group
+      tag: Scene
+  com.meta.models.SceneNode:
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node27
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh22
+        com.meta.components.Visibility:
+          visible: true
+      tag: node27
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node29
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh24
+        com.meta.components.Visibility:
+          visible: true
+      tag: node29
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node28
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh23
+        com.meta.components.Visibility:
+          visible: true
+      tag: node28
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node26
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh21
+        com.meta.components.Visibility:
+          visible: true
+      tag: node26
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node25
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh20
+        com.meta.components.Visibility:
+          visible: true
+      tag: node25
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Group
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0
+            - -1.57079637
+            - 0
+            - 0
+          rotation.format: Euler
+          scale:
+            - 10
+            - 10
+            - 10
+          translation:
+            - -2.98023224e-08
+            - 0
+            - -0.127504885
+          componentVersion: 1
+          children:
+            - ref:node25
+            - ref:node26
+            - ref:node29
+            - ref:node27
+            - ref:node28
+        com.meta.components.Visibility:
+          visible: true
+      tag: Group
+metadata:
+  version: 1.35

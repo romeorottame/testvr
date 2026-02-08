@@ -1,0 +1,336 @@
+entities:
+  com.meta.models.Scene:
+    - components:
+        com.meta.components.Name:
+          {}
+        com.meta.components.Scene:
+          nodes:
+            - ref:node52
+            - ref:node50
+            - ref:node43
+            - ref:node55
+            - ref:node45
+            - ref:node54
+            - ref:node53
+            - ref:node46
+            - ref:node48
+            - ref:node47
+            - ref:node49
+            - ref:node56
+            - ref:node44
+      tag: Scene
+  com.meta.models.SceneNode:
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node49
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh35
+        com.meta.components.Visibility:
+          visible: true
+      tag: node49
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node44
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh30
+        com.meta.components.Visibility:
+          visible: true
+      tag: node44
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node47
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh33
+        com.meta.components.Visibility:
+          visible: true
+      tag: node47
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node48
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh34
+        com.meta.components.Visibility:
+          visible: true
+      tag: node48
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node54
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh40
+        com.meta.components.Visibility:
+          visible: true
+      tag: node54
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node56
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh42
+        com.meta.components.Visibility:
+          visible: true
+      tag: node56
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node45
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh31
+        com.meta.components.Visibility:
+          visible: true
+      tag: node45
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node53
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh39
+        com.meta.components.Visibility:
+          visible: true
+      tag: node53
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node55
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh41
+        com.meta.components.Visibility:
+          visible: true
+      tag: node55
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node43
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh29
+        com.meta.components.Visibility:
+          visible: true
+      tag: node43
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node46
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh32
+        com.meta.components.Visibility:
+          visible: true
+      tag: node46
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node52
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh38
+        com.meta.components.Visibility:
+          visible: true
+      tag: node52
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: node50
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1
+            - 0
+            - 0
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          componentVersion: 1
+        com.meta.components.SceneNodeMesh:
+          mesh: ref:mesh36
+        com.meta.components.Visibility:
+          visible: true
+      tag: node50
+metadata:
+  version: 1.35
